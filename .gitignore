@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+data/
+logs/
+*.log/
+
+# Configuration with secrets
+config.json
+
+# Database
+db.json
+
+# Logs
+*.log
+reminder.log
+whatsapp-bot/reminder.log
+telegram-bot/telegram-reminder.log
+
+# Profile data
+profile/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+

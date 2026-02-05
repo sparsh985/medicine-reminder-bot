@@ -1,0 +1,25 @@
+{
+  "name": "whatsapp-better",
+  "version": "1.0.0",
+  "main": "whatsapp-bot/whatsapp-api.js",
+  "scripts": {
+    "start": "node whatsapp-bot/whatsapp-api.js",
+    "start:telegram": "node telegram-bot/telegram-bot.js",
+    "get-chat-id": "node telegram-bot/get-chat-id.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "WhatsApp medicine reminder app using Meta Business API",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "express": "^4.21.2",
+    "lowdb": "1.0.0",
+    "node-cron": "^4.2.1",
+    "node-notifier": "^10.0.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "puppeteer": "^24.32.0",
+    "winston": "^3.19.0"
+  }
+}

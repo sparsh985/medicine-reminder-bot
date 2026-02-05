@@ -1,0 +1,53 @@
+{
+  "whatsapp": {
+    "accessToken": "YOUR_ACCESS_TOKEN_HERE",
+    "phoneNumberId": "YOUR_PHONE_NUMBER_ID_HERE",
+    "businessAccountId": "YOUR_BUSINESS_ACCOUNT_ID_HERE",
+    "verifyToken": "YOUR_RANDOM_VERIFY_TOKEN_HERE",
+    "webhookUrl": "https://your-domain.com/webhook"
+  },
+  "telegram": {
+    "botToken": "YOUR_TELEGRAM_BOT_TOKEN_HERE",
+    "targetUsers": [
+      {
+        "chatId": "YOUR_CHAT_ID_HERE",
+        "name": "User Name (optional)"
+      }
+    ],
+    "schedules": [
+      {
+        "time": "09:00",
+        "enabled": true
+      },
+      {
+        "time": "21:00",
+        "enabled": true
+      }
+    ],
+    "callingService": {
+      "enabled": false,
+      "type": "system",
+      "accountSid": "YOUR_TWILIO_ACCOUNT_SID",
+      "authToken": "YOUR_TWILIO_AUTH_TOKEN",
+      "fromNumber": "+1234567890",
+      "callbackUrl": "https://your-domain.com/twilio-callback"
+    },
+    "_callingServiceTypes": {
+      "system": "Opens system dialer (macOS Phone/FaceTime, Windows dialer, Linux xdg-open)",
+      "telegram-voice": "Sends a voice-like message via Telegram",
+      "twilio": "Uses Twilio API for automated phone calls (requires account)"
+    }
+  },
+  "reminders": {
+    "reminderText": "💊 Reminder: Please take your medicine. Reply 'done' or 'taken' when you've taken it.",
+    "initialIntervalMs": 60000,
+    "maxAttempts": 120,
+    "maxTotalRuntimeMs": 86400000,
+    "expBackoffFactor": 1.5,
+    "maxIntervalMs": 86400000,
+    "stopWords": ["done", "taken", "i took it", "done!", "taken!", "took", "yes", "acknowledged"],
+    "callAfterMs": 600000,
+    "callEnabled": true
+  }
+}
+
